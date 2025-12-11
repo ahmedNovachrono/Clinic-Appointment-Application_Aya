@@ -37,6 +37,7 @@
             ClientSize = new Size(1217, 650);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ResumeLayout(false);
         }
 

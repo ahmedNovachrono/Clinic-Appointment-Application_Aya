@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Clinic_Appointment_Application.Page
 {
-    public partial class UserControl1 : UserControl
+    public partial class addReception : UserControl
     {
-        public UserControl1()
+        public addReception()
         {
             InitializeComponent();
         }

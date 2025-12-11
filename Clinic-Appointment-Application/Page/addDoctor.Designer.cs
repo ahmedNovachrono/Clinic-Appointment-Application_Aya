@@ -1,6 +1,6 @@
 ﻿namespace Clinic_Appointment_Application.Page
 {
-    partial class UserControl1
+    partial class addDoctor
     {
         /// <summary> 
         /// Required designer variable.

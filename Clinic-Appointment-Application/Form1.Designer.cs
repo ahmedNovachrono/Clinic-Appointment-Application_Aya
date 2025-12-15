@@ -28,19 +28,45 @@
         /// </summary>
         private void InitializeComponent()
         {
+            menuPanel = new Panel();
+            button1 = new Button();
+            menuPanel.SuspendLayout();
             SuspendLayout();
+            // 
+            // menuPanel
+            // 
+            menuPanel.Controls.Add(button1);
+            menuPanel.Dock = DockStyle.Left;
+            menuPanel.Location = new Point(0, 0);
+            menuPanel.Name = "menuPanel";
+            menuPanel.Size = new Size(200, 650);
+            menuPanel.TabIndex = 1;
+            // 
+            // button1
+            // 
+            button1.Location = new Point(0, 68);
+            button1.Name = "button1";
+            button1.Size = new Size(200, 66);
+            button1.TabIndex = 0;
+            button1.Text = "button1";
+            button1.UseVisualStyleBackColor = true;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1217, 650);
+            Controls.Add(menuPanel);
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
+            menuPanel.ResumeLayout(false);
             ResumeLayout(false);
         }
 
         #endregion
+
+        private Panel menuPanel;
+        private Button button1;
     }
 }

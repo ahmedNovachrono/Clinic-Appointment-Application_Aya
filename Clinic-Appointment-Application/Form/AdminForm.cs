@@ -21,5 +21,10 @@ namespace Clinic_Appointment_Application
         {
 
         }
+
+        private void button1_Click_1(object sender, EventArgs e)
+        {
+
+        }
     }
 }

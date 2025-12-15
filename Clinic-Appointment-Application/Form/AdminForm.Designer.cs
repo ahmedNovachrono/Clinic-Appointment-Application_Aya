@@ -28,103 +28,45 @@
         /// </summary>
         private void InitializeComponent()
         {
-            panel1 = new Panel();
-            panel2 = new Panel();
-            homeButton = new Button();
-            addReceptionButton = new Button();
-            addDoctorButton = new Button();
-            panel1.SuspendLayout();
+            menuPanel = new Panel();
+            button1 = new Button();
+            menuPanel.SuspendLayout();
             SuspendLayout();
             // 
-            // panel1
+            // menuPanel
             // 
-            panel1.BackColor = SystemColors.ControlDarkDark;
-            panel1.Controls.Add(addDoctorButton);
-            panel1.Controls.Add(addReceptionButton);
-            panel1.Controls.Add(homeButton);
-            panel1.Dock = DockStyle.Left;
-            panel1.Location = new Point(0, 0);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(250, 450);
-            panel1.TabIndex = 0;
+            menuPanel.Controls.Add(button1);
+            menuPanel.Dock = DockStyle.Left;
+            menuPanel.Location = new Point(0, 0);
+            menuPanel.Name = "menuPanel";
+            menuPanel.Size = new Size(200, 646);
+            menuPanel.TabIndex = 0;
             // 
-            // panel2
+            // button1
             // 
-            panel2.BackColor = SystemColors.ControlDark;
-            panel2.Dock = DockStyle.Fill;
-            panel2.Location = new Point(250, 0);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(596, 450);
-            panel2.TabIndex = 1;
-            // 
-            // homeButton
-            // 
-            homeButton.BackColor = SystemColors.ControlDarkDark;
-            homeButton.FlatAppearance.BorderColor = Color.Red;
-            homeButton.FlatAppearance.BorderSize = 0;
-            homeButton.FlatStyle = FlatStyle.Flat;
-            homeButton.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point);
-            homeButton.ForeColor = SystemColors.ButtonHighlight;
-            homeButton.Location = new Point(26, 77);
-            homeButton.Name = "homeButton";
-            homeButton.RightToLeft = RightToLeft.No;
-            homeButton.Size = new Size(194, 40);
-            homeButton.TabIndex = 0;
-            homeButton.Text = "Home";
-            homeButton.UseVisualStyleBackColor = false;
-            homeButton.Click += button1_Click;
-            // 
-            // addReceptionButton
-            // 
-            addReceptionButton.BackColor = SystemColors.ControlDarkDark;
-            addReceptionButton.FlatAppearance.BorderColor = Color.Red;
-            addReceptionButton.FlatAppearance.BorderSize = 0;
-            addReceptionButton.FlatStyle = FlatStyle.Flat;
-            addReceptionButton.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point);
-            addReceptionButton.ForeColor = SystemColors.ButtonHighlight;
-            addReceptionButton.Location = new Point(26, 182);
-            addReceptionButton.Name = "addReceptionButton";
-            addReceptionButton.RightToLeft = RightToLeft.No;
-            addReceptionButton.Size = new Size(194, 40);
-            addReceptionButton.TabIndex = 1;
-            addReceptionButton.Text = "Add Receptionest";
-            addReceptionButton.UseVisualStyleBackColor = false;
-            // 
-            // addDoctorButton
-            // 
-            addDoctorButton.BackColor = SystemColors.ControlDarkDark;
-            addDoctorButton.FlatAppearance.BorderColor = Color.Red;
-            addDoctorButton.FlatAppearance.BorderSize = 0;
-            addDoctorButton.FlatStyle = FlatStyle.Flat;
-            addDoctorButton.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point);
-            addDoctorButton.ForeColor = SystemColors.ButtonHighlight;
-            addDoctorButton.Location = new Point(26, 284);
-            addDoctorButton.Name = "addDoctorButton";
-            addDoctorButton.RightToLeft = RightToLeft.No;
-            addDoctorButton.Size = new Size(194, 40);
-            addDoctorButton.TabIndex = 2;
-            addDoctorButton.Text = "Add Doctor";
-            addDoctorButton.UseVisualStyleBackColor = false;
+            button1.Location = new Point(0, 68);
+            button1.Name = "button1";
+            button1.Size = new Size(200, 66);
+            button1.TabIndex = 0;
+            button1.Text = "button1";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click_1;
             // 
             // AdminForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(846, 450);
-            Controls.Add(panel2);
-            Controls.Add(panel1);
+            ClientSize = new Size(1142, 646);
+            Controls.Add(menuPanel);
             Name = "AdminForm";
             Text = "Form2";
-            panel1.ResumeLayout(false);
+            menuPanel.ResumeLayout(false);
             ResumeLayout(false);
         }
 
         #endregion
 
-        private Panel panel1;
-        private Button homeButton;
-        private Panel panel2;
-        private Button addDoctorButton;
-        private Button addReceptionButton;
+        private Panel menuPanel;
+        private Button button1;
     }
 }

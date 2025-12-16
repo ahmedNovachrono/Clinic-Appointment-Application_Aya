@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Clinic_Appointment_Application.Page;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -7,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Xml.Linq;
 
 namespace Clinic_Appointment_Application
 {
@@ -26,5 +28,23 @@ namespace Clinic_Appointment_Application
         {
 
         }
+
+        private void addDoctorBtn_Click(object sender, EventArgs e)
+        {
+            loadPage(new addDoctor());
+            headerLbl.Text = "Add Doctor";
+            
+        }
+
+
+        private void loadPage(UserControl page)
+        {
+            contentPanel.Controls.Clear();
+
+            page.Dock = DockStyle.Fill;
+            contentPanel.Controls.Add(page);
+        }
+
+        
     }
 }

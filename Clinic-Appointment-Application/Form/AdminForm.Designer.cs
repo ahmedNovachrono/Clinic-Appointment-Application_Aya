@@ -29,12 +29,12 @@
         private void InitializeComponent()
         {
             menuPanel = new Panel();
-            addRecptionBtn = new Button();
-            addDoctorBtn = new Button();
-            mangeBtn = new Button();
             appointmensBtn = new Button();
+            mangeBtn = new Button();
+            addDoctorBtn = new Button();
+            addRecptionBtn = new Button();
             headerPnel = new Panel();
-            label1 = new Label();
+            headerLbl = new Label();
             contentPanel = new Panel();
             menuPanel.SuspendLayout();
             headerPnel.SuspendLayout();
@@ -53,6 +53,43 @@
             menuPanel.Size = new Size(200, 643);
             menuPanel.TabIndex = 0;
             // 
+            // appointmensBtn
+            // 
+            appointmensBtn.FlatAppearance.BorderSize = 0;
+            appointmensBtn.FlatStyle = FlatStyle.Flat;
+            appointmensBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            appointmensBtn.Location = new Point(0, 143);
+            appointmensBtn.Name = "appointmensBtn";
+            appointmensBtn.Size = new Size(197, 52);
+            appointmensBtn.TabIndex = 4;
+            appointmensBtn.Text = "Appointments";
+            appointmensBtn.UseVisualStyleBackColor = true;
+            // 
+            // mangeBtn
+            // 
+            mangeBtn.FlatAppearance.BorderSize = 0;
+            mangeBtn.FlatStyle = FlatStyle.Flat;
+            mangeBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            mangeBtn.Location = new Point(3, 368);
+            mangeBtn.Name = "mangeBtn";
+            mangeBtn.Size = new Size(197, 52);
+            mangeBtn.TabIndex = 3;
+            mangeBtn.Text = "Mange";
+            mangeBtn.UseVisualStyleBackColor = true;
+            // 
+            // addDoctorBtn
+            // 
+            addDoctorBtn.FlatAppearance.BorderSize = 0;
+            addDoctorBtn.FlatStyle = FlatStyle.Flat;
+            addDoctorBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            addDoctorBtn.Location = new Point(0, 293);
+            addDoctorBtn.Name = "addDoctorBtn";
+            addDoctorBtn.Size = new Size(197, 52);
+            addDoctorBtn.TabIndex = 2;
+            addDoctorBtn.Text = "Add Doctor";
+            addDoctorBtn.UseVisualStyleBackColor = true;
+            addDoctorBtn.Click += addDoctorBtn_Click;
+            // 
             // addRecptionBtn
             // 
             addRecptionBtn.FlatAppearance.BorderSize = 0;
@@ -66,62 +103,26 @@
             addRecptionBtn.UseVisualStyleBackColor = true;
             addRecptionBtn.Click += button1_Click_1;
             // 
-            // addDoctorBtn
-            // 
-            addDoctorBtn.FlatAppearance.BorderSize = 0;
-            addDoctorBtn.FlatStyle = FlatStyle.Flat;
-            addDoctorBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
-            addDoctorBtn.Location = new Point(0, 319);
-            addDoctorBtn.Name = "addDoctorBtn";
-            addDoctorBtn.Size = new Size(197, 52);
-            addDoctorBtn.TabIndex = 2;
-            addDoctorBtn.Text = "Add Doctor";
-            addDoctorBtn.UseVisualStyleBackColor = true;
-            // 
-            // mangeBtn
-            // 
-            mangeBtn.FlatAppearance.BorderSize = 0;
-            mangeBtn.FlatStyle = FlatStyle.Flat;
-            mangeBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
-            mangeBtn.Location = new Point(3, 412);
-            mangeBtn.Name = "mangeBtn";
-            mangeBtn.Size = new Size(197, 52);
-            mangeBtn.TabIndex = 3;
-            mangeBtn.Text = "Mange";
-            mangeBtn.UseVisualStyleBackColor = true;
-            // 
-            // appointmensBtn
-            // 
-            appointmensBtn.FlatAppearance.BorderSize = 0;
-            appointmensBtn.FlatStyle = FlatStyle.Flat;
-            appointmensBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
-            appointmensBtn.Location = new Point(0, 143);
-            appointmensBtn.Name = "appointmensBtn";
-            appointmensBtn.Size = new Size(197, 52);
-            appointmensBtn.TabIndex = 4;
-            appointmensBtn.Text = "Appointments";
-            appointmensBtn.UseVisualStyleBackColor = true;
-            // 
             // headerPnel
             // 
-            headerPnel.Controls.Add(label1);
+            headerPnel.Controls.Add(headerLbl);
             headerPnel.Dock = DockStyle.Top;
             headerPnel.Location = new Point(200, 0);
             headerPnel.Name = "headerPnel";
             headerPnel.Size = new Size(854, 100);
             headerPnel.TabIndex = 1;
             // 
-            // label1
+            // headerLbl
             // 
-            label1.BackColor = Color.FromArgb(249, 223, 223);
-            label1.Dock = DockStyle.Fill;
-            label1.Font = new Font("Segoe UI", 17F, FontStyle.Regular, GraphicsUnit.Point);
-            label1.Location = new Point(0, 0);
-            label1.Name = "label1";
-            label1.Size = new Size(854, 100);
-            label1.TabIndex = 0;
-            label1.Text = "label1";
-            label1.TextAlign = ContentAlignment.MiddleCenter;
+            headerLbl.BackColor = Color.FromArgb(249, 223, 223);
+            headerLbl.Dock = DockStyle.Fill;
+            headerLbl.Font = new Font("Segoe UI", 17F, FontStyle.Regular, GraphicsUnit.Point);
+            headerLbl.Location = new Point(0, 0);
+            headerLbl.Name = "headerLbl";
+            headerLbl.Size = new Size(854, 100);
+            headerLbl.TabIndex = 0;
+            headerLbl.Text = "label1";
+            headerLbl.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // contentPanel
             // 
@@ -155,7 +156,7 @@
         private Button mangeBtn;
         private Button addDoctorBtn;
         private Panel headerPnel;
-        private Label label1;
+        private Label headerLbl;
         private Panel contentPanel;
     }
 }

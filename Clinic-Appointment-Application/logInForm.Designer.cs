@@ -28,20 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
             panel1 = new Panel();
             logLbl = new Label();
             logInPanel = new Panel();
+            errorLbl = new Label();
             label2 = new Label();
             passwordTxt = new TextBox();
             label1 = new Label();
             logBtn = new Button();
             userIDtxt = new TextBox();
-            errorProvider1 = new ErrorProvider(components);
-            errorLbl = new Label();
             panel1.SuspendLayout();
             logInPanel.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)errorProvider1).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -80,6 +77,18 @@
             logInPanel.Size = new Size(1217, 524);
             logInPanel.TabIndex = 1;
             // 
+            // errorLbl
+            // 
+            errorLbl.Anchor = AnchorStyles.None;
+            errorLbl.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            errorLbl.ForeColor = Color.Red;
+            errorLbl.Location = new Point(436, 78);
+            errorLbl.Name = "errorLbl";
+            errorLbl.Size = new Size(377, 52);
+            errorLbl.TabIndex = 6;
+            errorLbl.Text = "label3";
+            errorLbl.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // label2
             // 
             label2.Anchor = AnchorStyles.None;
@@ -93,6 +102,7 @@
             // 
             // passwordTxt
             // 
+            passwordTxt.Anchor = AnchorStyles.None;
             passwordTxt.Location = new Point(548, 230);
             passwordTxt.Name = "passwordTxt";
             passwordTxt.Size = new Size(202, 27);
@@ -111,6 +121,7 @@
             // 
             // logBtn
             // 
+            logBtn.Anchor = AnchorStyles.None;
             logBtn.BackColor = Color.FromArgb(249, 223, 223);
             logBtn.FlatAppearance.BorderColor = Color.White;
             logBtn.FlatAppearance.BorderSize = 2;
@@ -127,25 +138,11 @@
             // 
             // userIDtxt
             // 
+            userIDtxt.Anchor = AnchorStyles.None;
             userIDtxt.Location = new Point(548, 155);
             userIDtxt.Name = "userIDtxt";
             userIDtxt.Size = new Size(202, 27);
             userIDtxt.TabIndex = 2;
-            // 
-            // errorProvider1
-            // 
-            errorProvider1.ContainerControl = this;
-            // 
-            // errorLbl
-            // 
-            errorLbl.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            errorLbl.ForeColor = Color.Red;
-            errorLbl.Location = new Point(436, 78);
-            errorLbl.Name = "errorLbl";
-            errorLbl.Size = new Size(377, 52);
-            errorLbl.TabIndex = 6;
-            errorLbl.Text = "label3";
-            errorLbl.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // logInForm
             // 
@@ -160,7 +157,6 @@
             panel1.ResumeLayout(false);
             logInPanel.ResumeLayout(false);
             logInPanel.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)errorProvider1).EndInit();
             ResumeLayout(false);
         }
 
@@ -174,7 +170,6 @@
         private TextBox userIDtxt;
         private Label label2;
         private TextBox passwordTxt;
-        private ErrorProvider errorProvider1;
         private Label errorLbl;
     }
 }

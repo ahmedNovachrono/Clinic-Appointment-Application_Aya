@@ -2,9 +2,12 @@
 
 
 <Doctors>
-	
-	
-	<doctorID>dr22211149</doctorID>
-	<doctorName>Ali Nasr</doctorName>
+
+	<Doctor>
+		<doctorID>dr22211149</doctorID>
+		<doctorName>Ali Nasr</doctorName>
+		<doctorPassword>123</doctorPassword>
+	</Doctor>
+
 	
 </Doctors>

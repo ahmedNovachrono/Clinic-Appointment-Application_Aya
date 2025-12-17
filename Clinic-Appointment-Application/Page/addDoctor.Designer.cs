@@ -57,7 +57,7 @@
             addDoctorPasswordTxt.Location = new Point(600, 331);
             addDoctorPasswordTxt.Name = "addDoctorPasswordTxt";
             addDoctorPasswordTxt.Size = new Size(202, 27);
-            addDoctorPasswordTxt.TabIndex = 9;
+            addDoctorPasswordTxt.TabIndex = 3;
             // 
             // label1
             // 
@@ -93,7 +93,7 @@
             addDoctorTxtID.Location = new Point(600, 180);
             addDoctorTxtID.Name = "addDoctorTxtID";
             addDoctorTxtID.Size = new Size(202, 27);
-            addDoctorTxtID.TabIndex = 7;
+            addDoctorTxtID.TabIndex = 1;
             // 
             // label3
             // 
@@ -112,7 +112,7 @@
             addDoctorNameTxt.Location = new Point(600, 256);
             addDoctorNameTxt.Name = "addDoctorNameTxt";
             addDoctorNameTxt.Size = new Size(202, 27);
-            addDoctorNameTxt.TabIndex = 11;
+            addDoctorNameTxt.TabIndex = 2;
             // 
             // DoctorSpectialist
             // 
@@ -131,7 +131,7 @@
             addDoctorSpectialistTxt.Location = new Point(600, 411);
             addDoctorSpectialistTxt.Name = "addDoctorSpectialistTxt";
             addDoctorSpectialistTxt.Size = new Size(202, 27);
-            addDoctorSpectialistTxt.TabIndex = 13;
+            addDoctorSpectialistTxt.TabIndex = 4;
             // 
             // addDoctorErrorLbl
             // 

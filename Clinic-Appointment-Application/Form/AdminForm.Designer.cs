@@ -61,7 +61,7 @@
             appointmensBtn.Location = new Point(0, 143);
             appointmensBtn.Name = "appointmensBtn";
             appointmensBtn.Size = new Size(197, 52);
-            appointmensBtn.TabIndex = 4;
+            appointmensBtn.TabIndex = 0;
             appointmensBtn.Text = "Appointments";
             appointmensBtn.UseVisualStyleBackColor = true;
             // 
@@ -98,7 +98,7 @@
             addRecptionBtn.Location = new Point(3, 219);
             addRecptionBtn.Name = "addRecptionBtn";
             addRecptionBtn.Size = new Size(197, 52);
-            addRecptionBtn.TabIndex = 0;
+            addRecptionBtn.TabIndex = 1;
             addRecptionBtn.Text = "Add Recption";
             addRecptionBtn.UseVisualStyleBackColor = true;
             addRecptionBtn.Click += button1_Click_1;

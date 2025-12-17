@@ -33,7 +33,7 @@ namespace Clinic_Appointment_Application
         {
             loadPage(new addDoctor());
             headerLbl.Text = "Add Doctor";
-            
+
         }
 
 
@@ -45,6 +45,6 @@ namespace Clinic_Appointment_Application
             contentPanel.Controls.Add(page);
         }
 
-        
+
     }
 }

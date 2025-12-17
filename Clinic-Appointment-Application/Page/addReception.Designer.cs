@@ -56,14 +56,13 @@
             addRecptionPanel.Name = "addRecptionPanel";
             addRecptionPanel.Size = new Size(1139, 738);
             addRecptionPanel.TabIndex = 0;
-            addRecptionPanel.Paint += addRecptionPanel_Paint;
             // 
             // addRceptionistErrorLbl
             // 
             addRceptionistErrorLbl.Anchor = AnchorStyles.None;
             addRceptionistErrorLbl.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
             addRceptionistErrorLbl.ForeColor = Color.Red;
-            addRceptionistErrorLbl.Location = new Point(387, 127);
+            addRceptionistErrorLbl.Location = new Point(354, 136);
             addRceptionistErrorLbl.Name = "addRceptionistErrorLbl";
             addRceptionistErrorLbl.Size = new Size(377, 52);
             addRceptionistErrorLbl.TabIndex = 25;
@@ -118,7 +117,6 @@
             label1.TabIndex = 18;
             label1.Text = "Rceptionist ID";
             label1.TextAlign = ContentAlignment.MiddleCenter;
-            label1.Click += label1_Click;
             // 
             // addRceptionistBtn
             // 

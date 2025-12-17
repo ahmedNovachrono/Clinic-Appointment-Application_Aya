@@ -79,7 +79,7 @@
             addDoctorBtn.FlatStyle = FlatStyle.Flat;
             addDoctorBtn.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
             addDoctorBtn.ForeColor = SystemColors.ControlDarkDark;
-            addDoctorBtn.Location = new Point(600, 527);
+            addDoctorBtn.Location = new Point(560, 522);
             addDoctorBtn.Name = "addDoctorBtn";
             addDoctorBtn.Size = new Size(139, 51);
             addDoctorBtn.TabIndex = 6;
@@ -138,7 +138,7 @@
             addDoctorErrorLbl.Anchor = AnchorStyles.None;
             addDoctorErrorLbl.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
             addDoctorErrorLbl.ForeColor = Color.Red;
-            addDoctorErrorLbl.Location = new Point(458, 93);
+            addDoctorErrorLbl.Location = new Point(445, 111);
             addDoctorErrorLbl.Name = "addDoctorErrorLbl";
             addDoctorErrorLbl.Size = new Size(377, 52);
             addDoctorErrorLbl.TabIndex = 15;

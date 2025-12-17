@@ -58,5 +58,10 @@ namespace Clinic_Appointment_Application.Page
             //Load everything to the table
 
         }
+
+        private void addDoctor_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

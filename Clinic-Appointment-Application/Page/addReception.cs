@@ -18,15 +18,7 @@ namespace Clinic_Appointment_Application.Page
             InitializeComponent();
         }
 
-        private void addRecptionPanel_Paint(object sender, PaintEventArgs e)
-        {
 
-        }
-
-        private void label1_Click(object sender, EventArgs e)
-        {
-
-        }
 
         private void addRceptionistBtn_Click(object sender, EventArgs e)
         {

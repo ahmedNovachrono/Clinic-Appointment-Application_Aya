@@ -16,6 +16,8 @@ namespace Clinic_Appointment_Application.Page
         public addReception()
         {
             InitializeComponent();
+            addRceptionistErrorLbl.Text = "";
+            
         }
 
 
@@ -44,19 +46,25 @@ namespace Clinic_Appointment_Application.Page
         private void addRceptionistToDatabase(string recpName, string recpPassword, string recpID)
         {
             //loading the Rceptionist database
-            string doctorDatabasePath = Path.Combine(logInForm.GetPath(), "DB", "recptionDatabase.xml");
-            XDocument doctorDB = XDocument.Load(doctorDatabasePath);
+            string rceptionDatabasePath = Path.Combine(logInForm.GetPath(), "DB", "recptionDatabase.xml");
+            XDocument rceptioDB =  XDocument.Load(rceptionDatabasePath);
 
+            foreach(XElement rception in rceptioDB.Descendants("Rception"))
+            {
+                if(recpID == rception.Element("rceptionistID")?.Value)
+                {
+                    addRceptionistErrorLbl.Text = "ID already exist for another rception";
+                    return;
+                }
+            }
 
-            doctorDB.Root.Add(new XElement("doctor"),
-                new XElement("rceptionistID", recpID),
+            rceptioDB.Root.Add(new XElement("Rception", new XElement("rceptionistID", recpID),
                 new XElement("recptionistName", recpName),
-                new XElement("recptionistPassword", recpPassword)
+                new XElement("recptionistPassword", recpPassword))
                 );
 
-            doctorDB.Save(doctorDatabasePath);
+            rceptioDB.Save(rceptionDatabasePath);
 
-            //Load everything to the table
 
         }
     }

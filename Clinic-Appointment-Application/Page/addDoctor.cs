@@ -45,12 +45,20 @@ namespace Clinic_Appointment_Application.Page
             string doctorDatabasePath = Path.Combine(logInForm.GetPath(), "DB", "doctorDatabase.xml");
             XDocument doctorDB = XDocument.Load(doctorDatabasePath);
 
+            foreach(XElement doctor in doctorDB.Descendants("Doctor"))
+            {
+                if (doctorID == doctor.Element("doctorID")?.Value)
+                {
+                    addDoctorErrorLbl.Text = "ID already exist with another doctor";
+                    return;
+                }
+            }
 
-            doctorDB.Root.Add(new XElement("doctor"),
-                new XElement("doctorID", doctorID),
+            doctorDB.Root?.Add(new XElement("Doctor", new XElement("doctorID", doctorID),
                 new XElement("doctorName", docName),
                 new XElement("doctorPassword", docPassword),
-                new XElement("doctorSpecialist", docSpecialist)
+                new XElement("doctorSpecialist", docSpecialist))
+        
                 );
 
             doctorDB.Save(doctorDatabasePath);

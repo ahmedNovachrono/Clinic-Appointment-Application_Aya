@@ -1,10 +1,8 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
-
-
-
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Recptions>
-	<Recption>
-		<recptionID>re223</recptionID>
-		<recptionName>Aya</recptionName>
-	</Recption>
+  <Rception>
+    <rceptionistID>rc223</rceptionistID>
+    <recptionistName>AH</recptionistName>
+    <recptionistPassword>12</recptionistPassword>
+  </Rception>
 </Recptions>

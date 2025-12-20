@@ -19,15 +19,7 @@ namespace Clinic_Appointment_Application
             InitializeComponent();
         }
 
-        private void button1_Click(object sender, EventArgs e)
-        {
 
-        }
-
-        private void button1_Click_1(object sender, EventArgs e)
-        {
-
-        }
 
         private void addDoctorBtn_Click(object sender, EventArgs e)
         {
@@ -45,6 +37,12 @@ namespace Clinic_Appointment_Application
             contentPanel.Controls.Add(page);
         }
 
+        private void addRecptionBtn_Click(object sender, EventArgs e)
+        {
+            loadPage(new addReception());
+            headerLbl.Text = "Add Rceptionest";
+        }
 
+       
     }
 }

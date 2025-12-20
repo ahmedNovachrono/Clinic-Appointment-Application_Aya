@@ -101,7 +101,7 @@
             addRecptionBtn.TabIndex = 1;
             addRecptionBtn.Text = "Add Recption";
             addRecptionBtn.UseVisualStyleBackColor = true;
-            addRecptionBtn.Click += button1_Click_1;
+            addRecptionBtn.Click += addRecptionBtn_Click;
             // 
             // headerPnel
             // 

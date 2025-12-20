@@ -19,3 +19,4 @@ C:\Users\Acer\Desktop\Clenick-Appointment\Clinic-Appointment-Application\Clinic-
 C:\Users\Acer\Desktop\Clenick-Appointment\Clinic-Appointment-Application\Clinic-Appointment-Application\obj\Debug\net7.0-windows\Clinic-Appointment-Application.genruntimeconfig.cache
 C:\Users\Acer\Desktop\Clenick-Appointment\Clinic-Appointment-Application\Clinic-Appointment-Application\obj\Debug\net7.0-windows\ref\Clinic-Appointment-Application.dll
 C:\Users\Acer\Desktop\Clenick-Appointment\Clinic-Appointment-Application\Clinic-Appointment-Application\obj\Debug\net7.0-windows\Clinic_Appointment_Application.logInForm.resources
+C:\Users\Acer\Desktop\Clenick-Appointment\Clinic-Appointment-Application\Clinic-Appointment-Application\obj\Debug\net7.0-windows\Clinic_Appointment_Application.Page.managePage.resources

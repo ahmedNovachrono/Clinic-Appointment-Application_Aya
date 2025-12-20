@@ -16,5 +16,8 @@
     <Compile Update="Page\addReception.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Update="Page\managePage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

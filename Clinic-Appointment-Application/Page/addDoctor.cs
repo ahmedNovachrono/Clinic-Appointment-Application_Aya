@@ -21,11 +21,11 @@ namespace Clinic_Appointment_Application.Page
 
         private void addDoctorBtn_Click(object sender, EventArgs e)
         {
-            string docName = addDoctorNameTxt.Text;
-            string docPasswor = addDoctorPasswordTxt.Text;
-            string doctorID = addDoctorTxtID.Text;
-            string docSpecialist = addDoctorSpectialistTxt.Text;
-            if (doctorID == "" || docName == "" || docPasswor == "" || docSpecialist == "")
+            string docName = addDoctorNameTxt.Text.Trim();
+            string docPassword = addDoctorPasswordTxt.Text.Trim();
+            string doctorID = addDoctorTxtID.Text.Trim();
+            string docSpecialist = addDoctorSpectialistTxt.Text.Trim();
+            if (string.IsNullOrWhiteSpace(doctorID) || string.IsNullOrWhiteSpace(docName) || string.IsNullOrWhiteSpace(docPassword) || string.IsNullOrWhiteSpace(docSpecialist))
             {
                 addDoctorErrorLbl.Text = "Please Enter Information";
             }
@@ -34,7 +34,7 @@ namespace Clinic_Appointment_Application.Page
                 addDoctorErrorLbl.Text = "Doctor ID must start with dr";
             }
             else
-                addDoctorToDatabase(docName, docPasswor, doctorID, docSpecialist);
+                addDoctorToDatabase(docName, docPassword, doctorID, docSpecialist);
 
         }
 
@@ -45,7 +45,7 @@ namespace Clinic_Appointment_Application.Page
             string doctorDatabasePath = Path.Combine(logInForm.GetPath(), "DB", "doctorDatabase.xml");
             XDocument doctorDB = XDocument.Load(doctorDatabasePath);
 
-            foreach(XElement doctor in doctorDB.Descendants("Doctor"))
+            foreach (XElement doctor in doctorDB.Descendants("Doctor"))
             {
                 if (doctorID == doctor.Element("doctorID")?.Value)
                 {
@@ -58,7 +58,7 @@ namespace Clinic_Appointment_Application.Page
                 new XElement("doctorName", docName),
                 new XElement("doctorPassword", docPassword),
                 new XElement("doctorSpecialist", docSpecialist))
-        
+
                 );
 
             doctorDB.Save(doctorDatabasePath);
@@ -67,9 +67,6 @@ namespace Clinic_Appointment_Application.Page
 
         }
 
-        private void addDoctor_Load(object sender, EventArgs e)
-        {
-
-        }
+       
     }
 }

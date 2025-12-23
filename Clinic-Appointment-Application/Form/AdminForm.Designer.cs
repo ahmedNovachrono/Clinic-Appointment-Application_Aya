@@ -29,6 +29,8 @@
         private void InitializeComponent()
         {
             menuPanel = new Panel();
+            menuLblHolderPanel = new Panel();
+            label1 = new Label();
             appointmensBtn = new Button();
             mangeBtn = new Button();
             addDoctorBtn = new Button();
@@ -37,12 +39,14 @@
             headerLbl = new Label();
             contentPanel = new Panel();
             menuPanel.SuspendLayout();
+            menuLblHolderPanel.SuspendLayout();
             headerPnel.SuspendLayout();
             SuspendLayout();
             // 
             // menuPanel
             // 
             menuPanel.BackColor = Color.FromArgb(245, 175, 175);
+            menuPanel.Controls.Add(menuLblHolderPanel);
             menuPanel.Controls.Add(appointmensBtn);
             menuPanel.Controls.Add(mangeBtn);
             menuPanel.Controls.Add(addDoctorBtn);
@@ -53,23 +57,46 @@
             menuPanel.Size = new Size(200, 643);
             menuPanel.TabIndex = 0;
             // 
+            // menuLblHolderPanel
+            // 
+            menuLblHolderPanel.Controls.Add(label1);
+            menuLblHolderPanel.Dock = DockStyle.Top;
+            menuLblHolderPanel.Location = new Point(0, 0);
+            menuLblHolderPanel.Name = "menuLblHolderPanel";
+            menuLblHolderPanel.Size = new Size(200, 125);
+            menuLblHolderPanel.TabIndex = 4;
+            // 
+            // label1
+            // 
+            label1.Dock = DockStyle.Fill;
+            label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point);
+            label1.Location = new Point(0, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(200, 125);
+            label1.TabIndex = 0;
+            label1.Text = "Menu";
+            label1.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // appointmensBtn
             // 
             appointmensBtn.FlatAppearance.BorderSize = 0;
             appointmensBtn.FlatStyle = FlatStyle.Flat;
             appointmensBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            appointmensBtn.ForeColor = Color.White;
             appointmensBtn.Location = new Point(0, 143);
             appointmensBtn.Name = "appointmensBtn";
             appointmensBtn.Size = new Size(197, 52);
             appointmensBtn.TabIndex = 0;
             appointmensBtn.Text = "Appointments";
             appointmensBtn.UseVisualStyleBackColor = true;
+            appointmensBtn.Click += appointmensBtn_Click;
             // 
             // mangeBtn
             // 
             mangeBtn.FlatAppearance.BorderSize = 0;
             mangeBtn.FlatStyle = FlatStyle.Flat;
             mangeBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            mangeBtn.ForeColor = Color.White;
             mangeBtn.Location = new Point(3, 368);
             mangeBtn.Name = "mangeBtn";
             mangeBtn.Size = new Size(197, 52);
@@ -82,6 +109,7 @@
             addDoctorBtn.FlatAppearance.BorderSize = 0;
             addDoctorBtn.FlatStyle = FlatStyle.Flat;
             addDoctorBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            addDoctorBtn.ForeColor = Color.White;
             addDoctorBtn.Location = new Point(0, 293);
             addDoctorBtn.Name = "addDoctorBtn";
             addDoctorBtn.Size = new Size(197, 52);
@@ -95,6 +123,7 @@
             addRecptionBtn.FlatAppearance.BorderSize = 0;
             addRecptionBtn.FlatStyle = FlatStyle.Flat;
             addRecptionBtn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            addRecptionBtn.ForeColor = Color.White;
             addRecptionBtn.Location = new Point(3, 219);
             addRecptionBtn.Name = "addRecptionBtn";
             addRecptionBtn.Size = new Size(197, 52);
@@ -116,7 +145,8 @@
             // 
             headerLbl.BackColor = Color.FromArgb(249, 223, 223);
             headerLbl.Dock = DockStyle.Fill;
-            headerLbl.Font = new Font("Segoe UI", 17F, FontStyle.Regular, GraphicsUnit.Point);
+            headerLbl.Font = new Font("Segoe UI", 17F, FontStyle.Bold, GraphicsUnit.Point);
+            headerLbl.ForeColor = Color.IndianRed;
             headerLbl.Location = new Point(0, 0);
             headerLbl.Name = "headerLbl";
             headerLbl.Size = new Size(854, 100);
@@ -144,6 +174,7 @@
             Name = "AdminForm";
             Text = "Form2";
             menuPanel.ResumeLayout(false);
+            menuLblHolderPanel.ResumeLayout(false);
             headerPnel.ResumeLayout(false);
             ResumeLayout(false);
         }
@@ -152,11 +183,13 @@
 
         private Panel menuPanel;
         private Button addRecptionBtn;
-        private Button appointmensBtn;
-        private Button mangeBtn;
         private Button addDoctorBtn;
         private Panel headerPnel;
         private Label headerLbl;
         private Panel contentPanel;
+        private Panel menuLblHolderPanel;
+        private Label label1;
+        private Button appointmensBtn;
+        private Button mangeBtn;
     }
 }

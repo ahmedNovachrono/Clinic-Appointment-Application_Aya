@@ -43,6 +43,10 @@ namespace Clinic_Appointment_Application
             headerLbl.Text = "Add Rceptionest";
         }
 
-       
+        private void appointmensBtn_Click(object sender, EventArgs e)
+        {
+            headerLbl.Text = "Appointments";
+            loadPage(new drSechedual());
+        }
     }
 }

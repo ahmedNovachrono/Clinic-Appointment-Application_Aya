@@ -1,9 +1,4 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Doctors>
-  <Doctor>
-    <doctorID>dr223</doctorID>
-    <doctorName>ali</doctorName>
-    <doctorPassword>`12</doctorPassword>
-    <doctorSpecialist>aa</doctorSpecialist>
-  </Doctor>
+  
 </Doctors>

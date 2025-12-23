@@ -4,39 +4,5 @@
 
 
 <Appointments>
-	<Appointment>
-		<doctorID>dr223</doctorID>
-		<doctorName>ali</doctorName>
-		<doctorSpecialist>ali</doctorSpecialist>
-		<patientID>p1476</patientID>
-		<patientName>ahmed</patientName>
-		<status>on</status>
-	</Appointment>
-
-	<Appointment>
-		<doctorID>dr223</doctorID>
-		<doctorName>ali</doctorName>
-		<doctorSpecialist>ali</doctorSpecialist>
-		<patientID>p1476</patientID>
-		<patientName>ahmed</patientName>
-		<status>on</status>
-	</Appointment>
-
-	<Appointment>
-		<doctorID>dr223</doctorID>
-		<doctorName>ali</doctorName>
-		<doctorSpecialist>ali</doctorSpecialist>
-		<patientID>p1476</patientID>
-		<patientName>ahmed</patientName>
-		<status>off </status>
-	</Appointment>
-
-	<Appointment>
-		<doctorID>dr223</doctorID>
-		<doctorName>ali</doctorName>
-		<doctorSpecialist>ali</doctorSpecialist>
-		<patientID>p1476</patientID>
-		<patientName>ahmed</patientName>
-		<status>off</status>
-	</Appointment>
+	
 </Appointments>

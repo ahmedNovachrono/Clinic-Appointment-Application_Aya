@@ -1,22 +1,37 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\Acer\Desktop\Clinic_Final_App\Clinic-Appointment-Application\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
   <ItemGroup>
+    <Compile Update="doctorForms\doctorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="doctorPages\doctorAppointments.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Update="logInForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Form\AdminForm.cs">
+    <Compile Update="AdminForm\AdminForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Page\drSechedual.cs">
+    <Compile Update="AdminPage\drSechedual.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Update="Page\addDoctor.cs">
+    <Compile Update="AdminPage\addDoctor.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Update="Page\addReception.cs">
+    <Compile Update="AdminPage\addReception.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Update="Page\managePage.cs">
+    <Compile Update="receptionForms\recptionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="receptionPage\addPaitietPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="receptionPage\pationtAppointementPage.cs">
       <SubType>UserControl</SubType>
     </Compile>
   </ItemGroup>

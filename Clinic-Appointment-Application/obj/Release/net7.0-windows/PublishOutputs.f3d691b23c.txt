@@ -1,0 +1,5 @@
+C:\Users\Acer\Desktop\Clicnk-APP-Published\Clinic-Appointment-Application.exe
+C:\Users\Acer\Desktop\Clicnk-APP-Published\Clinic-Appointment-Application.dll
+C:\Users\Acer\Desktop\Clicnk-APP-Published\Clinic-Appointment-Application.deps.json
+C:\Users\Acer\Desktop\Clicnk-APP-Published\Clinic-Appointment-Application.runtimeconfig.json
+C:\Users\Acer\Desktop\Clicnk-APP-Published\Clinic-Appointment-Application.pdb

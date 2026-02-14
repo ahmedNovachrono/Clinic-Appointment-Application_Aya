@@ -14,8 +14,13 @@ namespace Clinic_Appointment_Application
             errorLbl.Text = "";
         }
 
+
+      
+       
+
         private void logBtn_Click(object sender, EventArgs e)
         {
+            
             string ID = userIDtxt.Text;
             string password = passwordTxt.Text;
 
@@ -45,6 +50,7 @@ namespace Clinic_Appointment_Application
         {
             errorLbl.Text = "";
             XDocument doctorsDB = XDocument.Load(Path.Combine(GetPath(), "DB", "doctorDatabase.xml"));
+            XDocument recptionDB = XDocument.Load(Path.Combine(GetPath(), "DB", "recptionDatabase.xml"));
             if (ID == "admin" && password == "admin")
             {
                 AdminForm adminForm = new AdminForm();
@@ -55,6 +61,10 @@ namespace Clinic_Appointment_Application
             else if (ID.Contains("dr"))
             {
                 drLogIn(ID, password, doctorsDB);
+
+            }else if (ID.Contains("rc"))
+            {
+                rcLogIn(ID, password, recptionDB);
             }
             else
             {
@@ -62,8 +72,10 @@ namespace Clinic_Appointment_Application
             }
         }
 
+        public static string logdID;
         private void drLogIn(string ID, string password, XDocument doctorsDB)
         {
+            logdID = ID;
             foreach (XElement doctor in doctorsDB.Descendants("Doctor"))
             {
                 string docID = doctor.Element("doctorID").Value;
@@ -71,12 +83,38 @@ namespace Clinic_Appointment_Application
 
                 if (ID == docID && password == docPassword)
                 {
-                    Debug.WriteLine(docID + " " + docPassword);
+                    doctorForm docForm = new doctorForm();
+                    this.Hide();
+                    docForm.Show();
+                    docForm.FormClosed += (e, args) => this.Close();
 
                 }
                 else
                 {
-                    errorLbl.Text = "Wronf Information Please Try Again";
+                    errorLbl.Text = "Wrong Information Please Try Again";
+                }
+
+            }
+        }
+
+        private void rcLogIn(string ID, string password, XDocument recptionDB)
+        {
+            foreach (XElement recption in recptionDB.Descendants("Rception"))
+            {
+                string recpID = recption.Element("rceptionistID").Value;
+                string recpPassword = recption.Element("recptionistPassword").Value;
+
+                if (ID == recpID && password == recpPassword)
+                {
+                    recptionForm recpForm = new recptionForm();
+                    this.Hide();
+                    recpForm.Show();
+                    recpForm.FormClosed += (s, args) => this.Close();
+
+                }
+                else
+                {
+                    errorLbl.Text = "Wrong Information Please Try Again";
                 }
 
             }
